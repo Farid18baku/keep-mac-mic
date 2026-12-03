@@ -34,6 +34,8 @@ Prefer to read it first? [Download `keep-mac-mic.sh`](keep-mac-mic.sh), look it 
 
 Click the shield icon in the menu bar:
 
+<img src="images/menu.png" alt="Keep Mac Mic's menu open in the menu bar, with 'Keep Mac mic as input' checked and 'Input now: MacBook Air Microphone' below it" width="420">
+
 | Menu item | What it does |
 |---|---|
 | **Keep Mac mic as input** | Turns it on (checkmark) or off. |
